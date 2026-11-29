@@ -9,6 +9,7 @@ tags:
 author: nadra-nichols
 date: '2026-11-28'
 heroImage: ../../../assets/images/monsoon-season-style-rain-proof-outfits-singapore/hero.webp
+heroUncropped: true
 heroAlt: Woman in an olive raincoat and taupe hijab walks through a rainy Singapore cityscape holding a closed umbrella
 heroCaption: A rain-ready look for the city. AI-generated illustration.
 heroCredit: Arahkaii / AI-generated illustration
@@ -101,11 +102,6 @@ For more on where modest style is heading in the region, our deep dive on the [m
 
 The rain soaks you, then the mall freezes you. A fine-gauge merino or poly-blend cardigan, or a light knit vest over a long-sleeve top, solves both: it's thin enough to stuff in a tote and keeps you comfortable when you're damp. Avoid chunky cotton knits. They absorb water and then stay cold.
 
-<figure>
-  <img src="/images/monsoon-season-style/essentials.webp" alt="Loafers, jelly sandals, a nylon bag, umbrella, scarf and towel arranged on grey fabric" width="880" height="1100" loading="lazy">
-  <figcaption>A practical rainy-day kit. AI-generated illustration for Arahkaii.</figcaption>
-</figure>
-
 ### **7\. The shoes, honestly ranked**
 
 Shoes are where monsoon style is won or lost. In order of how much they'll save you:
@@ -144,6 +140,11 @@ Keep a small pouch in your work bag from December to February:
 * A spare underscarf or scarf, if you wear one
 
 It takes up less space than a water bottle and saves the whole day.
+
+<figure>
+  <img src="/images/monsoon-season-style/essentials.webp" alt="Loafers, jelly sandals, a nylon bag, umbrella, scarf and towel arranged on grey fabric" width="880" height="1100" loading="lazy">
+  <figcaption>A practical rainy-day kit. AI-generated illustration for Arahkaii.</figcaption>
+</figure>
 
 ## **What to do when you get home**
 
