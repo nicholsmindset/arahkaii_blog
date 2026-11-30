@@ -7,14 +7,14 @@ tags:
 - modest-style
 - singapore
 author: nadra-nichols
-date: '2026-11-28'
+date: '2026-11-30T20:00:00+08:00'
 heroImage: ../../../assets/images/monsoon-season-style-rain-proof-outfits-singapore/hero.webp
 heroUncropped: true
 heroAlt: Woman in an olive raincoat and taupe hijab walks through a rainy Singapore cityscape holding a closed umbrella
 heroCaption: A rain-ready look for the city. AI-generated illustration.
 heroCredit: Arahkaii / AI-generated illustration
-draft: true
-noindex: true
+draft: false
+noindex: false
 seoTitle: 'Monsoon season style: rain-proof outfits that look good'
 metaDescription: 'Rain-proof outfits for Singapore''s monsoon season: quick-dry fabrics, grippy shoes, hijab tips and 12 outfit formulas.'
 articleType: listicle
