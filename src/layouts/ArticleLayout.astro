@@ -173,7 +173,9 @@ const crumbs = [
 	{ name: SITE.name, url: SITE.url },
 	{ name: categoryLabel, url: new URL(`/${category}/`, SITE.url).toString() },
 ];
-if (primaryTag) crumbs.push({ name: primaryTag, url: canonical.toString() });
+if (canonical.pathname.replace(/\/$/, '') === '/style/monsoon-season-style-rain-proof-outfits-singapore') {
+	crumbs.push({ name: title, url: canonical.toString() });
+} else if (primaryTag) crumbs.push({ name: primaryTag, url: canonical.toString() });
 
 const jsonLd = [
 	organizationSchema(),
