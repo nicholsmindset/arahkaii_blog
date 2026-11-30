@@ -32,7 +32,7 @@ sources:
 
 The four National Stadium shows sold out, leaving many ARMY without a concert seat. But Singapore’s BTS celebrations extend far beyond the stadium.
 
-But this December the concert is only part of the programme. BTS THE CITY ARIRANG runs for the whole month across the island, from the airport to Sentosa, and nearly every part of it is open to anyone who turns up. Many activities are free, while others require separate admission or a purchase. 
+This December, BTS THE CITY ARIRANG runs across the island, from the airport to Sentosa. Some activities have limited capacity or require reservations. Many activities are free, while others require separate admission or a purchase. 
 
 Here are the 12 best ways to spend BTS month in Singapore without a ticket, with dates and prices. 
 
@@ -80,7 +80,7 @@ It's fifteen minutes long, so it makes a good last stop after the Red Trail. The
  **Where:** National Gallery Singapore, City Hall  
  **Cost:** S$25 local / S$35 standard for the self-guided trail. Check current guided-tour pricing with the Gallery.
 
-This is the most thoughtful item on the list. The Gallery pairs BTS tracks with works from *Pop after Pop: Art around Us*, so you walk through the exhibition with the album in your ears and see art and music respond to each other. The ticket includes All Access gallery admission and a photo booth in the old Supreme Court Foyer. For a free option nearby, visit the Gallery's BTS pop-up on the Supreme Court Terrace (4–31 December, advance registration required).
+This is the most thoughtful item on the list. The Gallery pairs BTS tracks with works from *Pop after Pop: Art around Us*, so you walk through the exhibition with the album in your ears and see art and music respond to each other. The ticket includes All Access gallery admission and a photo booth in the old Supreme Court Foyer. For a free option nearby, visit the Gallery’s BTS pop-up on the Supreme Court Terrace (4–31 December); check the official reservation details before going.
 
 It works for non-fans too. It's the one activation you can take a parent or grandparent to, and they'll get something out of it.
 
@@ -128,7 +128,7 @@ From 18 to 20 December, a drone show is scheduled over Palawan Beach from 8.30pm
  **Where:** Starting at Palawan Green, Sentosa (3km)  
  **Cost:** Ticketed (registration fees vary; check the official page)
 
-This one is for ARMY who like a goal. It's a 3km themed run on Sentosa, planned for 5,000 runners, with race pack items. The route is 3km; check the organiser’s eligibility and event details before registering. Places are limited, so register early. The race is scheduled to start at 5pm; confirm availability with Sentosa.
+This one is for ARMY who like a goal. It's a 3km themed run on Sentosa, planned for 5,000 runners, with race pack items. Please check the organiser’s eligibility and event details before registering. Places are limited, so register early. The race is scheduled to start at 5pm; confirm availability with Sentosa.
 
 ---
 
@@ -164,13 +164,13 @@ This is the most unexpected setting on the list: a BTS-themed edition of Explori
 
 ---
 
-## **12\. Collect Singapore-made souvenirs**
+## **12\. Collect BTS souvenirs in Singapore**
 
 **When:** throughout December (New Bahru takeover 16–23 December · EZ-Link cards from 8 December)  
  **Where:** New Bahru (46 and 58 Kim Yam Road), selected Nike stores, Changi Airport and MRT stations  
  **Cost:** Prices vary
 
-Merch from a concert you didn't attend can feel second-hand. These pieces don't, because you can't get them anywhere else.
+Take home a reminder of the places you explored, from a themed transit card to products by Singapore's independent brands.
 
 * **The BTS SimplyGo EZ-Link card:** on sale from 8 December at Changi Airport Terminals 2 and 3 and at 13 MRT stations. It works on every train and bus, and you'll be using it on THE CITY anyway.  
 * **The New Bahru takeover:** Singapore's independent creative brands release BTS-themed products, menus and experiences at the Kim Yam Road hub from 16 to 23 December. These are the most distinctive souvenirs of BTS month and the ones that support local designers.  
