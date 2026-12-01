@@ -95,6 +95,7 @@
 .article-image-wrap { margin-top: 24px; }
 .article-body-wrap { margin-top: 36px; }
 .hero-fig { margin: 0; }
+.hero-fig--monsoon { max-width: 1080px; margin-inline: auto; }
 .hero-fig .img,
 .hero-fig .media {
 	width: 100%;

@@ -173,7 +173,9 @@ const crumbs = [
 	{ name: SITE.name, url: SITE.url },
 	{ name: categoryLabel, url: new URL(`/${category}/`, SITE.url).toString() },
 ];
-if (primaryTag) crumbs.push({ name: primaryTag, url: canonical.toString() });
+if (canonical.pathname.replace(/\/$/, '') === '/style/monsoon-season-style-rain-proof-outfits-singapore') {
+	crumbs.push({ name: title, url: canonical.toString() });
+} else if (primaryTag) crumbs.push({ name: primaryTag, url: canonical.toString() });
 
 const jsonLd = [
 	organizationSchema(),
@@ -261,7 +263,7 @@ else if (listItems?.length) jsonLd.push(itemListSchema(listName ?? title, listIt
 
 		<!-- Lead image in a contained editorial band. -->
 		<div class="wrap article-image-wrap">
-			<figure class:list={['hero-fig', { 'hero-fig--uncropped': heroUncropped }]}>
+			<figure class:list={['hero-fig', { 'hero-fig--uncropped': heroUncropped, 'hero-fig--monsoon': Astro.url.pathname.replace(/\/$/, '') === '/style/monsoon-season-style-rain-proof-outfits-singapore' }]}>
 				<div class="media ar-3-2">
 					<Image src={heroImage} alt={heroAlt || heroCaption || title} loading="eager" fetchpriority="high" widths={[768, 1280, 1920]} sizes="(max-width:1440px) 100vw, 1280px" />
 				</div>
