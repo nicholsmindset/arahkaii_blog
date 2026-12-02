@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const DIST = path.resolve('dist');
+const SITE_ORIGIN = 'https://www.arahkaii.com';
 
 if (!fs.existsSync(DIST)) {
 	console.error('dist/ is missing. Run `npm run build` first.');
@@ -157,7 +158,11 @@ if (!fs.existsSync(indexFile)) {
 	sitemapFailures.push('sitemap-index.xml missing from build output');
 } else {
 	const segments = [...fs.readFileSync(indexFile, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)]
-		.map((m) => new URL(m[1]).pathname);
+		.map((m) => new URL(m[1]))
+		.map((url) => {
+			if (url.origin !== SITE_ORIGIN) sitemapFailures.push(`sitemap-index.xml: ${url.href} uses the wrong origin`);
+			return url.pathname;
+		});
 	const seen = new Map(); // path → segment that listed it
 	for (const segment of segments) {
 		const segmentFile = path.join(PUBLIC_ROOT, segment.replace(/^\//, ''));
@@ -166,7 +171,9 @@ if (!fs.existsSync(indexFile)) {
 			continue;
 		}
 		for (const m of fs.readFileSync(segmentFile, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)) {
-			const urlPath = new URL(m[1]).pathname;
+			const url = new URL(m[1]);
+			const urlPath = url.pathname;
+			if (url.origin !== SITE_ORIGIN) sitemapFailures.push(`${segment}: ${url.href} uses the wrong origin`);
 			if (!targetExists(urlPath)) sitemapFailures.push(`${segment}: ${urlPath} does not resolve to a built page`);
 			if (seen.has(urlPath)) sitemapFailures.push(`${urlPath} listed in both ${seen.get(urlPath)} and ${segment}`);
 			seen.set(urlPath, segment);
