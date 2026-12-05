@@ -26,7 +26,7 @@ sources:
     url: "https://www.livenation.sg/event/bts-world-tour-arirang-in-singapore-singapore-tickets-edp1675139"
 ---
 
-At 8pm on 1 December, the 40-metre waterfall at Jewel Changi Airport will turn red. That's the starting signal. For the next 31 days Singapore becomes the last stop of BTS's 2026: the Rain Vortex plays the *ARIRANG* album, Marina Bay and the river bridges glow red at night, a ten-metre inflatable sits on Palawan Beach, and on four nights at the National Stadium 55,000 people at a time get the real thing.
+At 8pm on 1 December, the 40-metre waterfall at Jewel Changi Airport will turn red. That's the starting signal. For the next 31 days Singapore becomes the last stop of BTS's 2026: the Rain Vortex plays the *ARIRANG* album, Marina Bay and the river bridges glow red at night, BTS-themed photo spots open along Sentosa’s beachfront, and on four nights at the National Stadium 55,000 people at a time get the real thing.
 
 STB calls it Singapore's largest island-wide fan activation for a recording artist. It's also a lot to keep track of. This guide covers the whole programme: concert dates, every BTS THE CITY activation with its dates and price, a map by neighbourhood and the practical details. Each topic links to a full guide.
 
@@ -113,8 +113,8 @@ Everything below comes from HYBE's official Weverse notice and the partners' own
 
 ### **Sentosa — the island day out**
 
-* **SWIM inflatable:** a nearly 10-metre installation based on the "Keep Swimming" motif from *SWIM*, at Palawan Beach, 4–31 December. **Free.**  
-* **Five photo points:** from Central Beach Bazaar to Palawan Green. **Free.**  
+* **SWIM inflatable:** viewing at Palawan Beach is temporarily suspended for maintenance. [HYBE expects it to resume in mid-December](https://weverse.io/bts/notice/40721), but there is no confirmed reopening date.  
+* **Five photo points:** from Central Beach Bazaar to Palawan Green, 4–31 December, 7am–10.30pm. **Free.**  
 * **Sensoryscape:** a red-lit walkway with hammocks. **Free.**  
 * **BTS-branded cable cars and Sentosa Express trains** through the month.  
 * **BTS THE CITY ARIRANG Run:** 12 December, a 3km route starting at Palawan Green, capped at about 5,000 runners. **Ticketed**, with race merchandise included. *(Prices vary by source. Check the official registration page.)*  
@@ -226,7 +226,7 @@ If you plan by area instead of by date, you'll spend more time at the activation
 
 **3\. Kallang (East-central).** The National Stadium, the Feel Alive Zone and the stadium roof lighting. Nearest MRT: Stadium (Circle Line, closest) and Kallang (East–West Line, about a 15-minute walk).
 
-**4\. Sentosa (South).** The SWIM inflatable, the photo points, Sensoryscape, the Run, the drone show, USS and the Fan Village. Plan a full day. Take the Sentosa Express from VivoCity (HarbourFront MRT).
+**4\. Sentosa (South).** Start with the free photo points at Central Beach Bazaar and Palawan Green. The SWIM inflatable at Palawan Beach is closed for maintenance, so check for a confirmed reopening date before making a trip for it. You can still plan a day around the photo points, Sensoryscape, the Run, the drone show, USS and the Fan Village. Take the Sentosa Express from VivoCity (HarbourFront MRT).
 
 **5\. Robertson Quay and River Valley (Central).** New Bahru's takeover. It pairs well with the bridge stretch of the Red Trail.
 
