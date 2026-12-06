@@ -16,6 +16,7 @@ import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
 import { brotliCompressSync, gzipSync, constants } from 'node:zlib';
+import { readPerfConfig } from './lib/perf-config.mjs';
 
 const DIST = fs.existsSync(path.resolve('dist/client')) ? path.resolve('dist/client') : path.resolve('dist');
 if (!fs.existsSync(DIST)) {
@@ -23,8 +24,14 @@ if (!fs.existsSync(DIST)) {
 	process.exit(1);
 }
 
-const RUNS = Number(process.env.PERF_RUNS ?? 3);
-const BUDGET_LCP_MS = Number(process.env.PERF_LCP_BUDGET_MS ?? 2000);
+let perfConfig;
+try {
+	perfConfig = readPerfConfig();
+} catch (error) {
+	console.error(`✗ Invalid performance budget configuration: ${error.message}`);
+	process.exit(1);
+}
+const { runs: RUNS, budgetLcpMs: BUDGET_LCP_MS } = perfConfig;
 const PAGES = ['/', '/dining/halal-fine-dining-singapore-2026/', '/latest/'];
 const PORT = 4173;
 
