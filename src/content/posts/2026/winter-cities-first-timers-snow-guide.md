@@ -26,17 +26,6 @@ listItems:
   - Seoul
   - Almaty
   - Harbin
-faq:
-  - q: When is the best time to see snow in Asia?
-    a: From late December to late February. January and the first half of February are the most reliable in Hokkaido, Korea's Gangwon province and northeast China.
-  - q: When is the Sapporo Snow Festival in 2027?
-    a: From 4 to 11 February 2027, at Odori Park, Susukino and Tsudome. Entry to the main sites is free. Otaru's Snow Light Path runs from 6 to 13 February 2027.
-  - q: Is Hokkaido halal-friendly?
-    a: Yes, increasingly. Sapporo publishes a list of halal-friendly restaurants, there's a mosque in the city, and the Daimaru department store at JR Sapporo Station has a prayer room. Most halal food is around Susukino and Odori.
-  - q: What should I wear for my first snow trip?
-    a: A thermal base layer, a warm mid layer (fleece or wool), and a windproof, waterproof outer jacket, plus waterproof boots with grippy soles, gloves, a beanie and heat packs. For hijab, use a thermal underscarf and a wool scarf.
-  - q: Can I see snow on a day trip from Tokyo?
-    a: Yes. GALA Yuzawa ski resort has its own Shinkansen station, about 71 minutes from Tokyo Station. Its slopes are open from 19 December 2026 to 5 May 2027.
 ---
 
 The first time you see real snow, you don't say anything clever. You stand outside the hotel lobby at 7am with your phone already out, your breath clouding in front of you, watching soft flakes land on your sleeve and stay there. Not melt. Stay. Then you realise your sneakers are soaked through, your fingers have stopped working, and you have no idea how to put a scarf on without looking like a burrito.
@@ -66,11 +55,6 @@ If you only do one snow trip, make it Hokkaido. Sapporo gets serious, reliable s
 **Halal status:** Sapporo makes a real effort for Muslim visitors. The city tourism board publishes a list of halal-friendly restaurants. Most halal food is around Susukino and the Odori grid, with smaller clusters along Tanukikoji Shopping Street and near JR Sapporo Station. Expect halal ramen (including halal wagyu ramen), halal wagyu steak and Hokkaido's famous seafood bowls (ask for them without mirin, which contains alcohol). Sapporo Masjid is the main mosque, and the Daimaru department store at JR Sapporo Station has a prayer room with wudu facilities on the 7th floor.
 
 **Best for:** literally anyone's first snow trip. Families, couples, friends, solo travellers.
-
-<figure>
-  <img src="/images/winter-cities-first-timers/sapporo-snow-sculpture.webp" alt="Illustration of an illuminated snow sculpture in Sapporo at night" width="1122" height="1402" loading="lazy">
-  <figcaption>A winter festival scene in Sapporo. AI-generated illustration.</figcaption>
-</figure>
 
 ### **2\. Tokyo \+ GALA Yuzawa, Japan: snow as a day trip**
 
