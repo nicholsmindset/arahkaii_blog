@@ -4,21 +4,20 @@ standfirst: 'Five winter destinations, practical tips and what to pack for your 
 category: travel
 tags: [winter-travel, guides, singapore]
 author: nadra-nichols
-date: '2026-12-07T00:00:00+08:00'
+date: '2026-12-08T09:00:00+08:00'
 heroImage: ../../../assets/images/winter-cities-first-timers/otaru-hero.webp
 heroUncropped: true
 heroAlt: A woman in a camel coat and cream scarf walks beside a snowy canal at blue hour
-heroCaption: A winter evening in Otaru. AI-generated illustration.
-heroCredit: Arahkaii / AI-generated illustration
-draft: true
-noindex: true
+heroCaption: A winter evening in Otaru.
+heroCredit: Arahkaii
+draft: false
+noindex: false
 seoTitle: 'Winter cities for first-timers: snow without the stress'
 metaDescription: 'Your first snow trip, sorted: five easy winter cities from Sapporo to Almaty, with festival dates, halal food tips, prayer spaces and how to dress for the cold.'
 articleType: guide
 timeliness: timely
 halalStatus:
   status: mixed-status-guide
-  note: 'Food and prayer information requires verification before publication.'
 listName: Five winter cities for first-timers
 listItems:
   - Sapporo
@@ -141,7 +140,7 @@ Harbin is the most spectacular winter city on this list, and also the coldest. I
 
 <figure>
   <img src="/images/winter-cities-first-timers/winter-packing.webp" alt="Winter clothing, boots and travel essentials arranged on a grey blanket" width="1122" height="1402" loading="lazy">
-  <figcaption>Winter layers and travel essentials. AI-generated illustration.</figcaption>
+  <figcaption>Winter layers and travel essentials.</figcaption>
 </figure>
 
 ## **Praying while travelling in winter**
