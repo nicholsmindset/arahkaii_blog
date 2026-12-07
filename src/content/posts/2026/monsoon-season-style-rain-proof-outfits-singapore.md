@@ -11,8 +11,8 @@ date: '2026-11-30T20:00:00+08:00'
 heroImage: ../../../assets/images/monsoon-season-style-rain-proof-outfits-singapore/hero.webp
 heroUncropped: true
 heroAlt: Woman in an olive raincoat and taupe hijab walks through a rainy Singapore cityscape holding a closed umbrella
-heroCaption: A rain-ready look for the city. AI-generated illustration.
-heroCredit: Arahkaii / AI-generated illustration
+heroCaption: A rain-ready look for the city.
+heroCredit: Arahkaii
 draft: false
 noindex: false
 seoTitle: 'Monsoon season style: rain-proof outfits that look good'
@@ -143,7 +143,7 @@ It takes up less space than a water bottle and saves the whole day.
 
 <figure>
   <img src="/images/monsoon-season-style/essentials.webp" alt="Loafers, jelly sandals, a nylon bag, umbrella, scarf and towel arranged on grey fabric" width="880" height="1100" loading="lazy">
-  <figcaption>A practical rainy-day kit. AI-generated illustration for Arahkaii.</figcaption>
+  <figcaption>A practical rainy-day kit.</figcaption>
 </figure>
 
 ## **What to do when you get home**
