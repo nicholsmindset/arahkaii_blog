@@ -7,7 +7,7 @@ author: nadra-nichols
 date: '2026-12-07T00:00:00+08:00'
 heroImage: ../../../assets/images/winter-cities-first-timers/otaru-hero.webp
 heroUncropped: true
-heroAlt: A woman in a camel coat and cream hijab walks beside a snowy canal at blue hour
+heroAlt: A woman in a camel coat and cream scarf walks beside a snowy canal at blue hour
 heroCaption: A winter evening in Otaru. AI-generated illustration.
 heroCredit: Arahkaii / AI-generated illustration
 draft: true
