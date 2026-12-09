@@ -16,6 +16,16 @@ seoTitle: 'Winter cities for first-timers: snow without the stress'
 metaDescription: 'Your first snow trip, sorted: five easy winter cities from Sapporo to Almaty, with festival dates, halal food tips, prayer spaces and how to dress for the cold.'
 articleType: guide
 timeliness: timely
+sources:
+  - name: "Sapporo Snow Festival — official 2027 dates"
+    url: "https://www.snowfes.com/news/948.html"
+    accessed: 2026-12-09
+  - name: "Otaru Tourism Association — Snow Light Path"
+    url: "https://otaru.gr.jp/winter"
+    accessed: 2026-12-09
+  - name: "GALA Yuzawa — official winter operating dates"
+    url: "https://gala.co.jp/winter/hours-pricing/?wovn=en"
+    accessed: 2026-12-09
 halalStatus:
   status: mixed-status-guide
 listName: Five winter cities for first-timers
