@@ -15,3 +15,13 @@ test('shared subjects work across desks, without recommending the current story'
 	assert.equal(selectReadNext([current, card('other', 'beauty'), relevant], current), relevant);
 	assert.equal(selectReadNext([current], current), undefined);
 });
+test('equal candidates use newest date then stable id ordering', () => {
+	const current = card('current', 'living');
+	const older = card('z-older', 'culture');
+	const newer = { ...card('z-newer', 'culture'), date: new Date('2026-09-02') };
+	assert.equal(selectReadNext([current, newer, older], current), newer);
+
+	const sameDateA = card('a-story', 'culture');
+	const sameDateB = card('b-story', 'culture');
+	assert.equal(selectReadNext([current, sameDateB, sameDateA], current), sameDateA);
+});
