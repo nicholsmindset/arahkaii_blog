@@ -69,7 +69,13 @@ export function withinRateLimit(key: string, limit: number, windowMs: number): b
 
 /** Best-effort client IP for rate-limit keying (Vercel sets x-forwarded-for). */
 export function clientIp(request: Request, fallback?: string): string {
+	// Astro's adapter supplies clientAddress from the platform's trusted
+	// connection metadata. Prefer it over forwarded headers, which a direct
+	// caller can provide themselves and rotate to evade the rate limit.
+	if (fallback) return fallback;
 	const forwarded = request.headers.get('x-forwarded-for');
 	if (forwarded) return forwarded.split(',')[0]!.trim();
-	return fallback ?? 'unknown';
+	const realIp = request.headers.get('x-real-ip');
+	if (realIp) return realIp.trim();
+	return 'unknown';
 }
