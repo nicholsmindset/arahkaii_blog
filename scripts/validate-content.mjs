@@ -26,6 +26,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { countInboundLinks } from './lib/content-validation.mjs';
 
 const ROOT = process.cwd();
 const POSTS = path.join(ROOT, 'src/content/posts');
@@ -144,17 +145,10 @@ for (const [cluster, members] of byCluster) {
 }
 
 // Inbound internal links per clustered post, counted across all published bodies.
-const inbound = new Map();
-for (const p of published) {
-	const links = [...p.body.matchAll(/\]\((\/[^)#?\s]+)/g)].map((m) => m[1].replace(/\/$/, ''));
-	for (const link of links) {
-		const target = published.find((q) => q !== p && link.endsWith(`/${q.slug}`));
-		if (target) inbound.set(target.slug, (inbound.get(target.slug) ?? 0) + 1);
-	}
-}
+const inbound = countInboundLinks(published);
 for (const p of published) {
 	if (!p.cluster) continue;
-	const count = inbound.get(p.slug) ?? 0;
+	const count = inbound.get(`/${p.category}/${p.slug}`) ?? 0;
 	if (count < MIN_INBOUND) {
 		errors.push(`${p.rel}: clustered article is an orphan — ${count} inbound internal link(s), needs ≥${MIN_INBOUND}`);
 	}
