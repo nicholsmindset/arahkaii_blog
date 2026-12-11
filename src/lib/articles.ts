@@ -56,6 +56,8 @@ export interface PostCard {
 /** Page size for the paginated /latest archive (and its sitemap segment). */
 export const LATEST_PAGE_SIZE = 24;
 
+let postsCache: CollectionEntry<'posts'>[] | null = null;
+
 /**
  * All listed posts, newest first. "Listed" excludes drafts, `noindex` posts
  * (they keep their own page but stay out of listings, search and RSS) and
@@ -63,12 +65,14 @@ export const LATEST_PAGE_SIZE = 24;
  * date).
  */
 export async function getPosts(): Promise<CollectionEntry<'posts'>[]> {
+	if (postsCache) return postsCache;
 	const now = new Date();
 	const posts = await getCollection(
 		'posts',
 		({ data }) => !data.draft && !data.noindex && data.date <= now,
 	);
-	return posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+	postsCache = posts.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+	return postsCache;
 }
 
 let cardsCache: PostCard[] | null = null;
