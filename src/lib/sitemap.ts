@@ -3,7 +3,7 @@
 // per content type; sitemap-index.xml ties them together at the URL
 // robots.txt already declares.
 
-import { SITE } from './seo';
+import { SITE } from './seo.ts';
 
 export type ChangeFreq = 'always' | 'hourly' | 'daily' | 'weekly' | 'monthly' | 'yearly' | 'never';
 
@@ -51,6 +51,11 @@ export function sitemapIndex(paths: string[]): Response {
 
 function xmlResponse(body: string): Response {
 	return new Response(`<?xml version="1.0" encoding="UTF-8"?>${body}`, {
-		headers: { 'Content-Type': 'application/xml; charset=utf-8' },
+		headers: {
+			'Content-Type': 'application/xml; charset=utf-8',
+			// Sitemaps are static build artefacts. Keep them warm at the edge while
+			// allowing a new deployment to become visible without a long browser cache.
+			'Cache-Control': 'public, max-age=300, s-maxage=3600, stale-while-revalidate=86400',
+		},
 	});
 }
