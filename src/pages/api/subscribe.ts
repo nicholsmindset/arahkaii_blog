@@ -6,12 +6,12 @@ import {
 	clientIp,
 	providerRequestSignal,
 } from '../../lib/api-guard';
+import { newsletterProvider } from '../../lib/newsletter';
 
 export const prerender = false;
 
 const EMAIL_PATTERN = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
-type NewsletterProvider = 'mailerlite' | 'beehiiv' | 'disabled';
-const provider = newsletterSettings.provider as NewsletterProvider;
+const provider = newsletterProvider(newsletterSettings.provider);
 
 function reply(status: number, body: Record<string, unknown>) {
 	return new Response(JSON.stringify(body), {
@@ -46,7 +46,9 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
 		return reply(422, { error: 'Enter a valid email address' });
 	}
 
-	if (provider === 'disabled') return reply(503, { error: 'Newsletter signups are paused' });
+	if (!provider || provider === 'disabled') {
+		return reply(503, { error: 'Newsletter signups are paused' });
+	}
 
 	try {
 		let response: Response;
