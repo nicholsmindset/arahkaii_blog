@@ -26,6 +26,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { canonicalPostPath } from './lib/content-routes.mjs';
 
 const ROOT = process.cwd();
 const POSTS = path.join(ROOT, 'src/content/posts');
@@ -54,6 +55,7 @@ const fmValue = (fm, key) => {
 
 const errors = [];
 const posts = walk(POSTS).filter((p) => /\.(md|mdx)$/.test(p));
+const canonicalPaths = new Map();
 const authorIds = new Set(fs.readdirSync(AUTHORS).map((f) => f.replace(/\.md$/, '')));
 const clusterIds = new Set(
 	fs.existsSync(CLUSTERS) ? fs.readdirSync(CLUSTERS).map((f) => f.replace(/\.md$/, '')) : [],
@@ -75,6 +77,15 @@ for (const file of posts) {
 	const reviewedBy = fmValue(fm, 'reviewedBy');
 	const hasMethod = /^method:\s*\S.+$/m.test(fm);
 	const heroCredit = fmValue(fm, 'heroCredit') ?? '';
+	const canonicalPath = canonicalPostPath(category, slug);
+	if (canonicalPath) {
+		const previous = canonicalPaths.get(canonicalPath);
+		if (previous) {
+			errors.push(`${rel}: canonical route ${canonicalPath} is already used by ${previous}`);
+		} else {
+			canonicalPaths.set(canonicalPath, rel);
+		}
+	}
 
 	// 1. AUTHOR — applies to drafts too: a bad id breaks the editorial pipeline.
 	if (author && !authorIds.has(author)) {
