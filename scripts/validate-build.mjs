@@ -33,6 +33,7 @@ const socialImageFailures = [];
 const newsletterFeedbackFailures = [];
 const redirectingInternalLinks = [];
 const shareFeedbackFailures = [];
+const duplicateIdFailures = [];
 const missingTargets = new Map();
 
 function targetExists(href) {
@@ -56,6 +57,11 @@ for (const file of htmlFiles) {
 
 	if (h1Count !== 1 || mainCount !== 1) {
 		semanticFailures.push({ file: relativeFile, h1Count, mainCount });
+	}
+	const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]);
+	const duplicateIds = [...new Set(ids.filter((id, index) => ids.indexOf(id) !== index))];
+	for (const id of duplicateIds) {
+		duplicateIdFailures.push(`${relativeFile}: duplicate id="${id}"`);
 	}
 	if (hasSocialImage && !/<meta property="og:image:alt" content="[^"]+"/.test(html)) {
 		socialImageFailures.push(`${relativeFile}: Open Graph image missing alt text`);
@@ -147,6 +153,11 @@ if (shareFeedbackFailures.length) {
 	for (const item of shareFeedbackFailures) console.error(`- ${item}`);
 }
 
+if (duplicateIdFailures.length) {
+	console.error('\nDuplicate HTML IDs:');
+	for (const item of duplicateIdFailures) console.error(`- ${item}`);
+}
+
 // ── Sitemap ↔ build parity ────────────────────────────────────────────────
 // The segmented sitemaps (src/pages/sitemap-*.xml.ts) must stay in lockstep
 // with the emitted pages: every sitemap URL resolves to a real page, and
@@ -197,9 +208,10 @@ if (
 	socialImageFailures.length ||
 	newsletterFeedbackFailures.length ||
 	shareFeedbackFailures.length ||
+	duplicateIdFailures.length ||
 	sitemapFailures.length
 ) process.exit(1);
 
 console.log(
-	`✓ ${htmlFiles.length} HTML pages checked · headings, landmarks, article and social images, internal links and segmented sitemaps validated.`,
+	`✓ ${htmlFiles.length} HTML pages checked · headings, landmarks, unique IDs, article and social images, internal links and segmented sitemaps validated.`,
 );
