@@ -934,6 +934,16 @@
 			"permanent": true
 		},
 		{
+			"source": "/halal-sunday-brunch-singapore",
+			"destination": "/dining/halal-sunday-brunch-singapore/",
+			"permanent": true
+		},
+		{
+			"source": "/halal-sunday-brunch-singapore/",
+			"destination": "/dining/halal-sunday-brunch-singapore/",
+			"permanent": true
+		},
+		{
 			"source": "/it-bags-2026-bag-report",
 			"destination": "/style/it-bags-2026-bag-report/",
 			"permanent": true
