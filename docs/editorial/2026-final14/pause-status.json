@@ -3,7 +3,7 @@
   "requested_on": "2026-10-26",
   "timezone": "Asia/Singapore",
   "workflow": "enabled",
-  "reason": "Only T-16 approved for release on 14 December. Remaining 13 stay paused. Saved dates and hashes refer to the original pause.",
+  "reason": "Seven original stories released or scheduled, including the winter comparison. The other seven remain drafts. Hashes and saved dates reflect the October pause.",
   "articles": [
     {
       "code": "B-23",
@@ -16,8 +16,9 @@
       "code": "F-34",
       "file": "src/content/posts/2026/year-end-sale-strategy.mdx",
       "saved_date": "2026-11-04",
-      "draft": true,
-      "sha256": "eb4a84d57e84a64edf7435a98ebcdb80635b54bf25b28d99f4e8dfc7c7a61243"
+      "draft": false,
+      "sha256": "eb4a84d57e84a64edf7435a98ebcdb80635b54bf25b28d99f4e8dfc7c7a61243",
+      "release_date": "2026-12-16T09:00:00+08:00"
     },
     {
       "code": "T-15",
@@ -44,22 +45,25 @@
       "code": "L-25",
       "file": "src/content/posts/2026/singapore-home-moisture-checklist.mdx",
       "saved_date": "2026-11-13",
-      "draft": true,
-      "sha256": "c094b089d35c3bf454609a86e080ee4ed1b1f96ed43419bad85542e316ecca7b"
+      "draft": false,
+      "sha256": "c094b089d35c3bf454609a86e080ee4ed1b1f96ed43419bad85542e316ecca7b",
+      "release_date": "2026-12-19T09:00:00+08:00"
     },
     {
       "code": "B-25",
       "file": "src/content/posts/2026/monsoon-skin-hair-care.mdx",
       "saved_date": "2026-11-16",
-      "draft": true,
-      "sha256": "ae7310d5fcc40a4acac4a6d0b36b15592718af59204a15f61416a546b64b2108"
+      "draft": false,
+      "sha256": "ae7310d5fcc40a4acac4a6d0b36b15592718af59204a15f61416a546b64b2108",
+      "release_date": "2026-12-17T09:00:00+08:00"
     },
     {
       "code": "B-01",
       "file": "src/content/posts/2026/humid-climate-skincare-routine.mdx",
       "saved_date": "2026-11-20",
-      "draft": true,
-      "sha256": "bb04913aa1858c29a2e8197a7c7e66b93d007d315b4eb2cc5e3215cc3c33312a"
+      "draft": false,
+      "sha256": "bb04913aa1858c29a2e8197a7c7e66b93d007d315b4eb2cc5e3215cc3c33312a",
+      "release_date": "2026-12-18T09:00:00+08:00"
     },
     {
       "code": "T-20",
@@ -79,8 +83,9 @@
       "code": "L-17",
       "file": "src/content/posts/2026/thoughtful-gifts-singapore.mdx",
       "saved_date": "2026-11-25",
-      "draft": true,
-      "sha256": "c2d5a60380b91ab9f239bb7c5ebea81dcc2794ccdf6581691fe461242a3d3cdc"
+      "draft": false,
+      "sha256": "c2d5a60380b91ab9f239bb7c5ebea81dcc2794ccdf6581691fe461242a3d3cdc",
+      "release_date": "2026-12-15T09:00:00+08:00"
     },
     {
       "code": "F-33",
@@ -93,8 +98,9 @@
       "code": "B-24",
       "file": "src/content/posts/2026/beauty-gifts-by-budget.mdx",
       "saved_date": "2026-11-30",
-      "draft": true,
-      "sha256": "1ad315491aa2f7f98dc02b072a57c33b46a20ec9f1d9243610f3b99353dea4fb"
+      "draft": false,
+      "sha256": "1ad315491aa2f7f98dc02b072a57c33b46a20ec9f1d9243610f3b99353dea4fb",
+      "release_date": "2026-12-14"
     },
     {
       "code": "T-16",
