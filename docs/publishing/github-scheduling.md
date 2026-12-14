@@ -1,6 +1,6 @@
 # Arahkaii: approve once, publish on the date
 
-**Partially resumed on 14 December 2026.** The workflow is enabled. Only the Sapporo, Tokyo and Seoul comparison (T-16) is cleared for release. The other 13 posts paused on 26 October remain drafts with their original dates. Review and update dates before approving any more releases.
+**Updated 14 December 2026.** The workflow is enabled. The winter comparison and beauty gifts are released. Eight further guides are scheduled daily from 15 to 22 December at 09:00 Singapore time. Seven original drafts stay paused. See pause-status.json for the original batch.
 
 Setup checked 25 October 2026: Vercel is connected to `nicholsmindset/arahkaii_blog`, production branch `main`. The main-branch hook is stored as the Actions secret `VERCEL_DEPLOY_HOOK`. Workflow activation requires this reviewed change to be merged; verify its Actions run before treating scheduling as enabled.
 
