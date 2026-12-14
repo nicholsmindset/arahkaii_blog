@@ -1,9 +1,9 @@
 {
-  "status": "paused",
+  "status": "partially_resumed",
   "requested_on": "2026-10-26",
   "timezone": "Asia/Singapore",
-  "workflow": "disabled_manually",
-  "reason": "User requested all scheduled articles paused",
+  "workflow": "enabled",
+  "reason": "Only T-16 approved for release on 14 December. Remaining 13 stay paused. Saved dates and hashes refer to the original pause.",
   "articles": [
     {
       "code": "B-23",
@@ -100,8 +100,10 @@
       "code": "T-16",
       "file": "src/content/posts/2026/first-winter-city-trip.mdx",
       "saved_date": "2026-12-02",
-      "draft": true,
-      "sha256": "edc7c17e585bceb79e83e7aef84aa63f36ed9f67483a79b5e5c1490b19bde09a"
+      "draft": false,
+      "sha256": "edc7c17e585bceb79e83e7aef84aa63f36ed9f67483a79b5e5c1490b19bde09a",
+      "release_date": "2026-12-14"
     }
-  ]
+  ],
+  "resumed_on": "2026-12-14"
 }
