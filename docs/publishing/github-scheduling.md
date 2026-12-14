@@ -1,6 +1,6 @@
 # Arahkaii: approve once, publish on the date
 
-**Updated 14 December 2026.** The workflow is enabled. The winter comparison and beauty gifts are released. Eight further guides are scheduled daily from 15 to 22 December at 09:00 Singapore time. Seven original drafts stay paused. See pause-status.json for the original batch.
+**Updated 14 December 2026.** The workflow is enabled. The winter comparison is live. Beauty Gifts by Budget is back in draft pending an update. Eight further guides are scheduled daily from 15 to 22 December at 09:00 Singapore time. Eight original drafts stay paused. See pause-status.json for the original batch.
 
 Setup checked 25 October 2026: Vercel is connected to `nicholsmindset/arahkaii_blog`, production branch `main`. The main-branch hook is stored as the Actions secret `VERCEL_DEPLOY_HOOK`. Workflow activation requires this reviewed change to be merged; verify its Actions run before treating scheduling as enabled.
 
