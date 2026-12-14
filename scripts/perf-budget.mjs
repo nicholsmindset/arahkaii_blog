@@ -16,6 +16,7 @@ import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
 import { brotliCompressSync, gzipSync, constants } from 'node:zlib';
+import { median } from './lib/perf-budget.mjs';
 
 const DIST = fs.existsSync(path.resolve('dist/client')) ? path.resolve('dist/client') : path.resolve('dist');
 if (!fs.existsSync(DIST)) {
@@ -72,8 +73,6 @@ const server = http.createServer((req, res) => {
 	});
 	res.end(body);
 });
-
-const median = (xs) => [...xs].sort((a, b) => a - b)[Math.floor(xs.length / 2)];
 
 server.listen(PORT, async () => {
 	console.log(`Serving ${path.relative(process.cwd(), DIST)} on :${PORT} · ${RUNS} runs/page · budget LCP<${BUDGET_LCP_MS}ms`);
