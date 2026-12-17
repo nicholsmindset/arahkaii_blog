@@ -321,6 +321,7 @@ const gtmSnippet = gtmEnabled
 
 		<script>
 			import { track } from '@vercel/analytics';
+			import { isSuccessfulSubscriptionResponse } from '../lib/newsletter';
 
 			// ARAHKAII v2 chrome + interactions. DOM-creating behaviours run on every
 			// astro:page-load; document-level listeners bind once (document persists
@@ -722,7 +723,7 @@ const gtmSnippet = gtmEnabled
 								website: website?.value || '',
 							}),
 						});
-						if (!response.ok) throw new Error('Subscription request failed');
+						if (!(await isSuccessfulSubscriptionResponse(response))) throw new Error('Subscription request failed');
 					} catch {
 						button?.removeAttribute('disabled');
 						form.removeAttribute('aria-busy');
