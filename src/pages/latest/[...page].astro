@@ -67,7 +67,7 @@ const jsonLd = [
 				<section class="latest-featured" aria-label="Featured latest stories">
 					<a class="latest-lead" href={featured[0].url}>
 						<div class="media latest-lead__image">
-							<Image src={featured[0].image} alt={featured[0].heroCaption || featured[0].title} loading="eager" fetchpriority="high" widths={[720, 1080, 1440]} sizes="(max-width: 860px) 100vw, 66vw" />
+							<Image src={featured[0].image} alt="" loading="eager" fetchpriority="high" widths={[720, 1080, 1440]} sizes="(max-width: 860px) 100vw, 66vw" />
 						</div>
 						<div class="latest-lead__copy">
 							<p class="eyebrow eyebrow--emerald">{featured[0].categoryLabel} · The latest</p>
@@ -79,7 +79,7 @@ const jsonLd = [
 					<div class="latest-featured__side">
 						{featured.slice(1).map((card) => (
 							<a class="latest-side-story" href={card.url}>
-								<div class="media"><Image src={card.image} alt={card.heroCaption || card.title} widths={[420, 720]} sizes="(max-width: 860px) 50vw, 28vw" /></div>
+								<div class="media"><Image src={card.image} alt="" widths={[420, 720]} sizes="(max-width: 860px) 50vw, 28vw" /></div>
 								<p class="eyebrow eyebrow--emerald">{card.categoryLabel}</p>
 								<h2>{card.title}</h2>
 								<span class="latest-meta">{fmtDate(card.date)}{card.readingMinutes ? ` · ${card.readingMinutes} min` : ''}</span>
@@ -105,7 +105,7 @@ const jsonLd = [
 				{archive.map((card) => (
 					<article class="latest-card">
 						<a href={card.url} class="latest-card__image media">
-							<Image src={card.image} alt={card.heroCaption || card.title} widths={[420, 720]} sizes="(max-width: 700px) 100vw, (max-width: 1050px) 50vw, 33vw" loading="lazy" />
+							<Image src={card.image} alt="" widths={[420, 720]} sizes="(max-width: 700px) 100vw, (max-width: 1050px) 50vw, 33vw" loading="lazy" />
 						</a>
 						<div class="latest-card__copy">
 							<div class="latest-card__top"><span>{card.categoryLabel}</span><time datetime={card.date.toISOString()}>{fmtDate(card.date)}</time></div>
