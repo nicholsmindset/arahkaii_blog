@@ -56,7 +56,7 @@ const jsonLd = [
 				{cards.map((card) => (
 					<article class="latest-card">
 						<a href={card.url} class="latest-card__image media">
-							<Image src={card.image} alt={card.heroCaption || card.title} widths={[420, 720]} sizes="(max-width: 700px) 100vw, (max-width: 1050px) 50vw, 33vw" loading="lazy" />
+							<Image src={card.image} alt="" widths={[420, 720]} sizes="(max-width: 700px) 100vw, (max-width: 1050px) 50vw, 33vw" loading="lazy" />
 						</a>
 						<div class="latest-card__copy">
 							<div class="latest-card__top"><span>{card.categoryLabel}</span><time datetime={card.date.toISOString()}>{fmtDate(card.date)}</time></div>
