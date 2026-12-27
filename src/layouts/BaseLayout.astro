@@ -400,7 +400,7 @@ const gtmSnippet = gtmEnabled
 			function getIndex(): Promise<any[]> {
 				if (searchIndex) return Promise.resolve(searchIndex);
 				if (!searchIndexRequest) {
-					searchIndexRequest = fetch('/search-index.json')
+					searchIndexRequest = fetch('/search-index.json', { signal: AbortSignal.timeout(10_000) })
 						.then((response) => {
 							if (!response.ok) throw new Error('Search index unavailable');
 							return response.json();
