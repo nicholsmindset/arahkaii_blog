@@ -27,7 +27,7 @@ const jsonLd = [organizationSchema(), websiteSchema(), webPageSchema({ name: 'Ad
 				<p class="advertise-hero-note">An independent publication. Every paid feature clearly labelled.</p>
 			</div>
 			{journal && <figure class="advertise-journal">
-				<a class="advertise-journal-image media" href={journal.url} tabindex="-1" aria-hidden="true"><Image src={journal.image} alt="" widths={[480, 800, 1200]} sizes="(max-width: 800px) calc(100vw - 48px), 46vw" loading="eager" fetchpriority="high" /></a>
+				<div class="advertise-journal-image media" aria-hidden="true"><Image src={journal.image} alt="" widths={[480, 800, 1200]} sizes="(max-width: 800px) calc(100vw - 48px), 46vw" loading="eager" fetchpriority="high" /></div>
 				<figcaption><div class="advertise-journal-caption"><div><span class="eyebrow">From the journal / {journal.categoryLabel}</span><p><a href={journal.url}>{journal.title} <span aria-hidden="true">↗</span></a></p></div><span class="advertise-caption-note">A sense of our editorial approach</span></div><p class="advertise-image-credit">Illustration: Arahkaii / fal.ai · AI-generated</p></figcaption>
 			</figure>}
 		</header>
