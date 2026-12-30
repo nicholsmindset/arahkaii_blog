@@ -30,6 +30,8 @@ At 8pm on 1 December, the 40-metre waterfall at Jewel Changi Airport will turn r
 
 STB calls it Singapore's largest island-wide fan activation for a recording artist. It's also a lot to keep track of. This guide covers the whole programme: concert dates, every BTS THE CITY activation with its dates and price, a map by neighbourhood and the practical details. Each topic links to a full guide.
 
+**Update, 30 December:** The Singapore concerts have ended. The Palawan Beach inflatable has reopened, and the Dance Mirror is inside the National Museum. Both are scheduled through 31 December; check the individual dates below for other activities.
+
 **Quick facts**
 
 |  |  |
@@ -103,7 +105,7 @@ Everything below comes from HYBE's official Weverse notice and the partners' own
 
 ### **National Museum of Singapore**
 
-* **Dance Mirror:** an outdoor installation, 1–31 December. **Free.**  
+* **Dance Mirror:** inside Stamford Gallery, Level 1, National Museum of Singapore, 1–31 December, 10am–7pm. **Free.**  
 * **Façade light-up:** 16–23 December, 7.30pm–midnight. **Free.**  
 * **Random Play Dance and K-pop dance-off:** 18 December, 7.30pm–9.30pm. **Free.**
 
@@ -113,7 +115,7 @@ Everything below comes from HYBE's official Weverse notice and the partners' own
 
 ### **Sentosa — the island day out**
 
-* **SWIM inflatable:** viewing at Palawan Beach is temporarily suspended for maintenance. [HYBE expects it to resume in mid-December](https://weverse.io/bts/notice/40721), but there is no confirmed reopening date.  
+* **SWIM inflatable:** Palawan Beach viewing resumed after maintenance, [confirmed by HYBE on 15 December](https://weverse.io/bts/notice/40721). Scheduled through 31 December, 7am–10.30pm.  
 * **Five photo points:** from Central Beach Bazaar to Palawan Green, 4–31 December, 7am–10.30pm. **Free.**  
 * **Sensoryscape:** a red-lit walkway with hammocks. **Free.**  
 * **BTS-branded cable cars and Sentosa Express trains** through the month.  
@@ -188,7 +190,7 @@ The locations below reflect the guide's earlier reporting; check the app and the
 | \# | Stamp location | What's there | Dates and hours | Ticket needed? |
 | ----- | ----- | ----- | ----- | ----- |
 | 1 | **Jewel Changi Airport**, Level 4 | Welcome Experience photo spot | 1–26 Dec, 10am–10pm | No |
-| 2 | **National Museum of Singapore**, by the outdoor Gemmill Fountain | Dance Mirror | 1–31 Dec, 10am–7pm | No |
+| 2 | **National Museum of Singapore**, Stamford Gallery, Level 1 | Dance Mirror | 1–31 Dec, 10am–7pm | No |
 | 3 | **National Gallery Singapore**, 1 St Andrew's Road | *Pop after Pop* Art Trail | 11–31 Dec, 10am–7pm | No. The Gallery says you don't need an Art Trail ticket for the stamp |
 | 4 | **Gardens by the Bay**, Supertree Grove | Supertrees Light and Music Experience | 12–22 Dec, 9.35pm–9.50pm | Free viewing from the World of Plants; the Grove needs a Christmas Wonderland ticket |
 | 5 | **The Kallang**, Stadium Riverside Walk | Feel Alive Zone | 9–22 Dec, 12pm–8pm | No |
@@ -226,7 +228,7 @@ If you plan by area instead of by date, you'll spend more time at the activation
 
 **3\. Kallang (East-central).** The National Stadium, the Feel Alive Zone and the stadium roof lighting. Nearest MRT: Stadium (Circle Line, closest) and Kallang (East–West Line, about a 15-minute walk).
 
-**4\. Sentosa (South).** Start with the free photo points at Central Beach Bazaar and Palawan Green. The SWIM inflatable at Palawan Beach is closed for maintenance, so check for a confirmed reopening date before making a trip for it. You can still plan a day around the photo points, Sensoryscape, the Run, the drone show, USS and the Fan Village. Take the Sentosa Express from VivoCity (HarbourFront MRT).
+**4\. Sentosa (South).** Start with the free photo points at Central Beach Bazaar and Palawan Green. The SWIM inflatable at Palawan Beach reopened after maintenance. For 30–31 December, the inflatable, photo points and Sensoryscape are scheduled through 10.30pm; the run, drone show and Fan Village have ended. Check USS admission and its separate event dates. Take the Sentosa Express from VivoCity (HarbourFront MRT).
 
 **5\. Robertson Quay and River Valley (Central).** New Bahru's takeover. It pairs well with the bridge stretch of the Red Trail.
 
