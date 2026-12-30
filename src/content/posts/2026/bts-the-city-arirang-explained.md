@@ -98,7 +98,7 @@ Each ‘THE CITY’ has used its host's character. Singapore's version uses thre
 
 **Water and light.** Jewel's Rain Vortex is the world's tallest indoor waterfall, and for 26 nights the BTS show will play on it. Add the Marina Bay skyline, the Supertrees and a drone show over Palawan Beach, and Singapore's edition is mostly a series of nights.
 
-**Culture alongside spectacle.** The National Gallery has built a ticketed Art Trail pairing BTS songs with works from its *Pop after Pop: Art around Us* exhibition. The National Museum has an outdoor Dance Mirror, a façade light-up and a random-play dance night. Asking the national cultural institutions to take part instead of only the malls is a notable choice, and it fits an album named after a folk song.
+**Culture alongside spectacle.** The National Gallery has built a ticketed Art Trail pairing BTS songs with works from its *Pop after Pop: Art around Us* exhibition. The National Museum programme included a façade light-up and a random-play dance night. The Dance Mirror is indoors at Stamford Gallery, Level 1, with viewing scheduled through 31 December, 10am–7pm, according to [HYBE’s updated notice](https://weverse.io/bts/notice/40721). Asking the national cultural institutions to take part instead of only the malls is a notable choice, and it fits an album named after a folk song.
 
 **Local brands, not only global ones.** New Bahru, the creative hub on Kim Yam Road, hosts a week of BTS-themed products and menus from Singapore's independent labels. There are BTS SimplyGo EZ-Link cards and branded HelloRide bicycles. Global partners are in the mix, but the souvenirs fans take home will often be made in Singapore.
 
