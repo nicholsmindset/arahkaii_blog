@@ -96,6 +96,8 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) die(`--date must be YYYY-MM-DD (got "${da
 const year = date.slice(0, 4);
 
 const slug = flags.slug && flags.slug !== true ? String(flags.slug) : slugify(title);
+if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || slug.length > 80)
+	die(`--slug must be a kebab-case path segment of 1–80 characters (got "${slug}")`);
 const tags = flags.tags && flags.tags !== true ? String(flags.tags).split(',').map((t) => t.trim()).filter(Boolean) : [];
 const draft = !!flags.draft;
 const dryRun = !!flags['dry-run'];
