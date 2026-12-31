@@ -36,18 +36,27 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 	</div>
 
 	<script>
-		let indexRequest: Promise<any[]> | null = null;
+		type SearchIndexState = Window & {
+			__arahkaiiSearchIndex?: any[];
+			__arahkaiiSearchIndexRequest?: Promise<any[]>;
+		};
+		const searchState = window as SearchIndexState;
 		function getIndex(): Promise<any[]> {
-			if (!indexRequest) {
-				indexRequest = fetch('/search-index.json')
+			if (searchState.__arahkaiiSearchIndex) return Promise.resolve(searchState.__arahkaiiSearchIndex);
+			if (!searchState.__arahkaiiSearchIndexRequest) {
+				searchState.__arahkaiiSearchIndexRequest = fetch('/search-index.json')
 					.then((response) => {
 						if (!response.ok) throw new Error('Search index unavailable');
 						return response.json();
 					})
-					.then((index) => (Array.isArray(index) ? index : []))
-					.catch(() => { indexRequest = null; return []; });
+					.then((index) => {
+						const normalised = Array.isArray(index) ? index : [];
+						searchState.__arahkaiiSearchIndex = normalised;
+						return normalised;
+					})
+					.catch(() => { searchState.__arahkaiiSearchIndexRequest = undefined; return []; });
 			}
-			return indexRequest;
+			return searchState.__arahkaiiSearchIndexRequest;
 		}
 		function escapeHtml(value: string): string {
 			return value.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
