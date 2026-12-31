@@ -395,20 +395,27 @@ const gtmSnippet = gtmEnabled
 				});
 			}
 
-			let searchIndex: any[] | null = null;
-			let searchIndexRequest: Promise<any[]> | null = null;
+			type SearchIndexState = Window & {
+				__arahkaiiSearchIndex?: any[];
+				__arahkaiiSearchIndexRequest?: Promise<any[]>;
+			};
+			const searchState = window as SearchIndexState;
 			function getIndex(): Promise<any[]> {
-				if (searchIndex) return Promise.resolve(searchIndex);
-				if (!searchIndexRequest) {
-					searchIndexRequest = fetch('/search-index.json')
+				if (searchState.__arahkaiiSearchIndex) return Promise.resolve(searchState.__arahkaiiSearchIndex);
+				if (!searchState.__arahkaiiSearchIndexRequest) {
+					searchState.__arahkaiiSearchIndexRequest = fetch('/search-index.json')
 						.then((response) => {
 							if (!response.ok) throw new Error('Search index unavailable');
 							return response.json();
 						})
-						.then((index) => (searchIndex = Array.isArray(index) ? index : []))
-						.catch(() => { searchIndexRequest = null; return []; });
+						.then((index) => {
+							const normalised = Array.isArray(index) ? index : [];
+							searchState.__arahkaiiSearchIndex = normalised;
+							return normalised;
+						})
+						.catch(() => { searchState.__arahkaiiSearchIndexRequest = undefined; return []; });
 				}
-				return searchIndexRequest;
+				return searchState.__arahkaiiSearchIndexRequest;
 			}
 			// Content-derived strings (titles/authors) are rendered into innerHTML
 			// below — escape them so a headline can never inject markup.
